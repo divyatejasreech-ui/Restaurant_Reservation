@@ -2,7 +2,7 @@
 A responsive restaurant website with table reservation functionality, email confirmation, and database storage.
 The project uses a static frontend deployed on Netlify and a Node.js backend deployed on Render, with MongoDB Atlas for data persistence and Brevo (SMTP) for email notifications.
 
-git clone https://github.com/Maheedhar2311/Restaurant.git
+git clone https://github.com/divyatejasreech-ui/Restaurant_Reservation.git
 
 
 🚀 Live Demo
